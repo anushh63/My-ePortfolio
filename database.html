@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Database Development</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Database Layer</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Full Stack</a></li>
+      <li><a href="frontend.html">Frontend</a></li>
+      <li><a href="backend.html">Backend</a></li>
+      <li><a href="database.html">Database</a></li>
+      <li><a href="html.html">HTML</a></li>
+      <li><a href="css.html">CSS</a></li>
+      <li><a href="bootstrap.html">Bootstrap</a></li>
+      <li><a href="javascript.html">JavaScript</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section>
+  <h2>About Databases</h2>
+  <p>
+    Databases are used to store and organize data in a structured way. Modern web 
+    applications require saving and retrieving data — for example, user accounts, 
+    orders, blog posts, or messages. A database enables this, allowing the backend 
+    to efficiently send and receive information to the frontend.
+  </p>
+  <p>
+    There are two main types of databases: <b>Relational Databases</b> like SQL, 
+    which store data in rows and columns with strict relationships, and 
+    <b>NoSQL Databases</b> like MongoDB, which are more flexible and store documents 
+    or objects.
+  </p>
+  <ul>
+    <li>Relational → MySQL, PostgreSQL (structured, reliable)</li>
+    <li>NoSQL → MongoDB, Firebase (flexible and scalable)</li>
+    <li>CRUD Operations → Create, Read, Update, Delete data</li>
+    <li>Critical for dynamic apps such as e-commerce, social media, messaging systems</li>
+  </ul>
+
+
+    <div class="info-box database-box">
+      <h3>Database Core</h3>
+      <ul>
+        <li>📊 <b>MySQL</b> → Relational DB</li>
+        <li>🗄️ <b>MongoDB</b> → NoSQL DB</li>
+        <li>🔍 <b>Queries</b> → CRUD operations</li>
+      </ul>
+    </div>
+
+    <h3>Example</h3>
+    <pre><code>
+-- Retrieve all users
+SELECT * FROM users;
+
+-- Insert a new order
+INSERT INTO orders (user_id, product, quantity)
+VALUES (1, "Keyboard", 2);
+    </code></pre>
+
+    <div class="nav-buttons">
+      <a href="backend.html" class="btn">⬅ Back to Backend</a>
+      <a href="frontend.html" class="btn">Return to Frontend 🔄</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2024 My ePortfolio – Database Page</p>
+</footer>
+</body>
+</html>

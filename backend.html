@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backend Development</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Backend Development</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Full Stack</a></li>
+      <li><a href="frontend.html">Frontend</a></li>
+      <li><a href="backend.html">Backend</a></li>
+      <li><a href="database.html">Database</a></li>
+      <li><a href="html.html">HTML</a></li>
+      <li><a href="css.html">CSS</a></li>
+      <li><a href="bootstrap.html">Bootstrap</a></li>
+      <li><a href="javascript.html">JavaScript</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section>
+  <h2>About the Backend</h2>
+  <p>
+    The backend is the behind-the-scenes part of a website that handles requests, 
+    runs logic, and interacts with databases. When a user clicks something on 
+    the frontend, the backend decides what should happen — such as logging in, 
+    processing a payment, or saving data to a database.
+  </p>
+  <p>
+    In modern development, backends are created using technologies like 
+    <b>Node.js with Express</b>, <b>Python with Django</b>, or <b>PHP with Laravel</b>. 
+    They provide <b>APIs</b> to communicate with the frontend and act as the 
+    “brain” of a web application.
+  </p>
+  <ul>
+    <li>Handles data processing and storage</li>
+    <li>Manages user authentication and security</li>
+    <li>Provides APIs for the frontend to use</li>
+    <li>Ensures business logic is correctly applied</li>
+  </ul>
+
+
+    <div class="info-box backend-box">
+      <h3>Backend Core</h3>
+      <ul>
+        <li>🌐 <b>Node.js</b> → JavaScript runtime</li>
+        <li>⚙️ <b>Express.js</b> → Web framework</li>
+        <li>🔗 <b>APIs</b> → Connect frontend & database</li>
+      </ul>
+    </div>
+
+    <h3>Example</h3>
+    <pre><code>
+const express = require("express");
+const app = express();
+
+app.get("/", (req, res) => {
+  res.send("Hello from backend!");
+});
+
+app.listen(3000, () => console.log("Server running"));
+    </code></pre>
+
+    <div class="nav-buttons">
+      <a href="frontend.html" class="btn">⬅ Back to Frontend</a>
+      <a href="database.html" class="btn">Go to Database ➡</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2024 My ePortfolio – Backend Page</p>
+</footer>
+</body>
+</html>
